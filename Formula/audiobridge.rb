@@ -2,17 +2,17 @@
 class Audiobridge < Formula
   desc "Low-latency network audio bridge between macOS and Linux"
   homepage "https://github.com/Nexgear75/audiobridge"
-  version "0.1.0"
+  version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/Nexgear75/audiobridge/releases/download/v0.1.0/audiobridge-aarch64-apple-darwin.tar.gz"
-      sha256 "67cc1d5909dfb629f5e14bec51db92003e3e6aff26bcf463feacac2c8f10da31"
+      url "https://github.com/Nexgear75/audiobridge/releases/download/v0.1.1/audiobridge-aarch64-apple-darwin.tar.gz"
+      sha256 "b210f23338074ca10f25c371b6263e4611f14de831ea7b67c99e88fc59cea5b6"
     end
     on_intel do
-      url "https://github.com/Nexgear75/audiobridge/releases/download/v0.1.0/audiobridge-x86_64-apple-darwin.tar.gz"
-      sha256 "ffa485eaa4adf5fd588385b99e3f397aee70aace9859dd166959ba822412849f"
+      url "https://github.com/Nexgear75/audiobridge/releases/download/v0.1.1/audiobridge-x86_64-apple-darwin.tar.gz"
+      sha256 "342e9ca73fc9673847da45321fb5cc2fa8879c3b7fbf51db213624a2811feee3"
     end
   end
 
@@ -20,12 +20,12 @@ class Audiobridge < Formula
   # distribution's ALSA config, which routes to PipeWire/PulseAudio.
   on_linux do
     on_arm do
-      url "https://github.com/Nexgear75/audiobridge/releases/download/v0.1.0/audiobridge-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "71059eb7f01ec994f05d5b6a4a954fe4d6f286ffdd90a5083832e8dac3cd46de"
+      url "https://github.com/Nexgear75/audiobridge/releases/download/v0.1.1/audiobridge-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "881d20b38ea4cdc4e8c1d40982bd03cb4ecbeb22c97dc635707333c305603607"
     end
     on_intel do
-      url "https://github.com/Nexgear75/audiobridge/releases/download/v0.1.0/audiobridge-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2c264d9d4efed6484159597ee38afbf3d20680816b9bc2ad5a2aeb3eadcc44c0"
+      url "https://github.com/Nexgear75/audiobridge/releases/download/v0.1.1/audiobridge-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "685bfd89f24bf682df58f35a829db53772b3ded937239fa61102511aca8bb436"
     end
   end
 
