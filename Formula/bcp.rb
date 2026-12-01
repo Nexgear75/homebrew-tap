@@ -2,28 +2,28 @@
 class Bcp < Formula
   desc "Copy and move files with progress bars, atomic writes and data-loss protection"
   homepage "https://github.com/Nexgear75/bcp"
-  version "0.1.0"
+  version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/Nexgear75/bcp/releases/download/v0.1.0/bcp-aarch64-apple-darwin.tar.gz"
-      sha256 "a9f0228da52d3311a078f8b7b956c2c7440daded466d20b9635cb50bea8f3f28"
+      url "https://github.com/Nexgear75/bcp/releases/download/v0.1.1/bcp-aarch64-apple-darwin.tar.gz"
+      sha256 "ad066f049aa0ee92abe790433cd744ad2ec73dab2b09ec8353af11999331252d"
     end
     on_intel do
-      url "https://github.com/Nexgear75/bcp/releases/download/v0.1.0/bcp-x86_64-apple-darwin.tar.gz"
-      sha256 "43ef6bcddd7754705001b6261fd735c8f9b86e81abd9faeb09ff763e4f8448b7"
+      url "https://github.com/Nexgear75/bcp/releases/download/v0.1.1/bcp-x86_64-apple-darwin.tar.gz"
+      sha256 "6117b95055ae5839630f49f2b83fa0af289992779bafdb714af676e11ce4b241"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Nexgear75/bcp/releases/download/v0.1.0/bcp-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "92ba947e8743d267db3bd8ee4b4da09263d3e9786b237e2da2b2a791395930e5"
+      url "https://github.com/Nexgear75/bcp/releases/download/v0.1.1/bcp-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9537a00fd5b0d45f36de79be46de6a4c52b77b24654140147ba7d2eb975a6e61"
     end
     on_intel do
-      url "https://github.com/Nexgear75/bcp/releases/download/v0.1.0/bcp-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7a86eeb41302087ab3cb7ec2470c0aacd9dc37c413aa9098113a5d37436784de"
+      url "https://github.com/Nexgear75/bcp/releases/download/v0.1.1/bcp-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "16fdcd1904b4d8c83ab5c25f4d23b90db784cfb31eccd5a8c84905d0801c31db"
     end
   end
 
